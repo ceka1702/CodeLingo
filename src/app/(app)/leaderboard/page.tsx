@@ -1,3 +1,11 @@
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import {
   Table,
   TableBody,
@@ -6,61 +14,56 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card";
-import { leaderboard } from "@/lib/data";
+import { leaderboard, userProgress } from "@/lib/data";
 import { cn } from "@/lib/utils";
-import { Crown } from "lucide-react";
+import { Trophy } from "lucide-react";
 
 export default function LeaderboardPage() {
   return (
     <div className="space-y-8">
-      <div>
+       <div>
         <h1 className="text-3xl font-bold tracking-tight">Leaderboard</h1>
-        <p className="text-muted-foreground">
-          See how you stack up against other learners.
-        </p>
+        <p className="text-muted-foreground">See how you stack up against other learners.</p>
       </div>
-
       <Card>
-        <CardContent className="p-0">
+        <CardHeader>
+          <div className="flex items-center gap-4">
+             <Trophy className="h-10 w-10 text-yellow-500" />
+            <div>
+            <CardTitle>Top Learners</CardTitle>
+            <CardDescription>This week's rankings</CardDescription>
+            </div>
+          </div>
+        </CardHeader>
+        <CardContent>
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead className="w-20 text-center">Rank</TableHead>
+                <TableHead className="w-[80px]">Rank</TableHead>
                 <TableHead>Player</TableHead>
                 <TableHead className="text-right">XP</TableHead>
               </TableRow>
             </TableHeader>
             <TableBody>
               {leaderboard.map((player) => (
-                <TableRow
-                  key={player.rank}
-                  className={cn(
-                    player.isCurrentUser &&
-                      "bg-accent/20 hover:bg-accent/30"
-                  )}
-                >
-                  <TableCell className="font-bold text-center text-lg">
-                    <div className="flex items-center justify-center">
-                    {player.rank === 1 && <Crown className="w-6 h-6 text-yellow-400 mr-2" />}
-                    {player.rank}
-                    </div>
-                  </TableCell>
+                <TableRow key={player.rank} className={cn(player.isCurrentUser && "bg-accent/50")}>
+                  <TableCell className="font-bold">{player.rank}</TableCell>
                   <TableCell>
-                    <div className="flex items-center gap-4">
-                      <Avatar>
-                        <AvatarImage src={player.avatar} />
+                    <div className="flex items-center gap-3">
+                      <Avatar className="h-8 w-8">
+                        <AvatarImage src={player.avatar} alt={player.name} />
                         <AvatarFallback>{player.name.charAt(0)}</AvatarFallback>
                       </Avatar>
                       <span className="font-medium">{player.name}</span>
                     </div>
                   </TableCell>
-                  <TableCell className="text-right font-mono text-base">
-                    {player.xp.toLocaleString()}
-                  </TableCell>
+                  <TableCell className="text-right font-mono">{player.xp}</TableCell>
                 </TableRow>
               ))}
             </TableBody>
           </Table>
         </CardContent>
+      </Card>
+    </div>
+  );
+}

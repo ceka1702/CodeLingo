@@ -70,3 +70,7 @@ export default function LanguageLessonsPage({
             </div>
           );
         })}
+      </div>
+    </div>
+  );
+}

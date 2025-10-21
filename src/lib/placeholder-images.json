@@ -3,28 +3,32 @@
     {
       "id": "badge-pythonista",
       "description": "Pythonista achievement badge",
-      "imageUrl": "https://picsum.photos/seed/badge1/100/100",
+      "imageUrl": "https://images.unsplash.com/photo-1677664563787-9a70ed15f3de?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbmFrZSUyMGF3YXJkfGVufDB8fHx8MTc2MTA2Mjg0MXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "snake award"
     },
     {
       "id": "badge-js-wizard",
       "description": "JavaScript Wizard achievement badge",
-      "imageUrl": "https://picsum.photos/seed/badge2/100/100",
+      "imageUrl": "https://images.unsplash.com/photo-1639122248968-9316b9dc8c05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYWdpYyUyMHN0YXJ8ZW58MHx8fHwxNzYxMDYyODQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "magic star"
     },
     {
       "id": "badge-csharp-champ",
       "description": "C# Champion achievement badge",
-      "imageUrl": "https://picsum.photos/seed/badge3/100/100",
+      "imageUrl": "https://images.unsplash.com/photo-1678831116169-772fd8f273d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0cm9waHklMjBzaGllbGR8ZW58MHx8fHwxNzYxMDYyODQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "trophy shield"
     },
     {
       "id": "badge-streak-5",
       "description": "5-day streak achievement badge",
-      "imageUrl": "https://picsum.photos/seed/badge4/100/100",
+      "imageUrl": "https://images.unsplash.com/photo-1643387404394-c2070043df97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmbGFtZSUyMGZpcmV8ZW58MHx8fHwxNzYxMDU2MjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "flame fire"
     },
     {
       "id": "user-avatar-1",
       "description": "Default user avatar",
-      "imageUrl": "https://picsum.photos/seed/user1/40
+      "imageUrl": "https://images.unsplash.com/photo-1724435811349-32d27f4d5806?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBhdmF0YXJ8ZW58MHx8fHwxNzYxMDU5ODUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    }
+  ]
+}

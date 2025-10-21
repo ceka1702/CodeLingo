@@ -53,7 +53,7 @@ export function CodeEditor({ starterCode }: { starterCode: string }) {
         <Textarea
           value={code}
           onChange={(e) => setCode(e.target.value)}
-          className="font-code text-base bg-card h-full w-full resize-none border-0 rounded-t-lg rounded-b-none focus-visible:ring-0 p-4"
+          className="font-mono text-base bg-card h-full w-full resize-none border-0 rounded-t-lg rounded-b-none focus-visible:ring-0 p-4"
           placeholder="Write your code here..."
         />
       </CardContent>
@@ -66,4 +66,21 @@ export function CodeEditor({ starterCode }: { starterCode: string }) {
             {feedback.type === 'success' ? <CheckCircle className="h-4 w-4" /> : <XCircle className="h-4 w-4" />}
             <AlertTitle className="font-bold">
               {feedback.type === "success" ? "Success!" : "Error"}
-            </Aler<ctrl63>
+            </AlertTitle>
+            <AlertDescription>{feedback.message}</AlertDescription>
+          </Alert>
+        )}
+        <div className="flex w-full justify-between items-center">
+          <div className="flex items-center gap-2 text-muted-foreground text-sm">
+            <Terminal className="h-4 w-4" />
+            <span>Output</span>
+          </div>
+          <Button onClick={handleSubmit} disabled={isLoading}>
+            {isLoading && <Loader className="mr-2 h-4 w-4 animate-spin" />}
+            {isLoading ? "Running..." : "Run Code"}
+          </Button>
+        </div>
+      </CardFooter>
+    </Card>
+  );
+}

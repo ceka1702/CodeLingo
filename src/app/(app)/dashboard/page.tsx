@@ -112,4 +112,9 @@ export default function DashboardPage() {
                 );
               })}
             </div>
-          </
+          </CardContent>
+        </Card>
+      </section>
+    </div>
+  );
+}

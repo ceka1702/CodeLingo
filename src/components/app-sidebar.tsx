@@ -11,8 +11,6 @@ import {
   SidebarMenuButton,
   SidebarGroup,
   SidebarGroupLabel,
-  SidebarMenuSub,
-  SidebarMenuSubButton,
   SidebarSeparator,
 } from "@/components/ui/sidebar";
 import {
@@ -85,4 +83,8 @@ export function AppSidebar() {
               </SidebarMenu>
             </CollapsibleContent>
           </Collapsible>
-        </SidebarGroup
+        </SidebarGroup>
+      </SidebarContent>
+    </Sidebar>
+  );
+}

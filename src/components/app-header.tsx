@@ -24,4 +24,9 @@ export function AppHeader() {
           {userAvatar && (
             <AvatarImage src={userAvatar.imageUrl} alt={userAvatar.description} />
           )}
-          <AvatarFallback>{userProgress.
+          <AvatarFallback>{userProgress.name.charAt(0)}</AvatarFallback>
+        </Avatar>
+      </div>
+    </header>
+  );
+}

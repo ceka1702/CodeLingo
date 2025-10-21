@@ -25,28 +25,28 @@ export const lessons = [
     id: 1,
     language: 'python',
     title: 'Python Basics',
-    challenges: [1, 2],
+    challenges: ['1', '2'],
     completed: true,
   },
   {
     id: 2,
     language: 'python',
     title: 'Control Flow',
-    challenges: [3],
+    challenges: ['3'],
     completed: false,
   },
   {
     id: 3,
     language: 'javascript',
     title: 'JavaScript Fundamentals',
-    challenges: [4],
+    challenges: ['4'],
     completed: false,
   },
 ];
 
 export const challenges = [
   {
-    id: 1,
+    id: '1',
     lessonId: 1,
     language: 'python',
     title: 'Hello, World!',
@@ -55,7 +55,7 @@ export const challenges = [
     starterCode: "print('Hello, ...')",
   },
   {
-    id: 2,
+    id: '2',
     lessonId: 1,
     language: 'python',
     title: 'Variables',
@@ -64,7 +64,7 @@ export const challenges = [
     starterCode: "message = ...\nprint(message)",
   },
   {
-    id: 3,
+    id: '3',
     lessonId: 2,
     language: 'python',
     title: 'If-Else Statements',
@@ -73,7 +73,7 @@ export const challenges = [
     starterCode: 'x = 10\n# Your code here',
   },
   {
-    id: 4,
+    id: '4',
     lessonId: 3,
     language: 'javascript',
     title: 'Variables with const',
@@ -89,7 +89,7 @@ export const userProgress = {
   level: 8,
   xpForNextLevel: 1500,
   streak: 5,
-  completedChallenges: [1],
+  completedChallenges: ['1'],
 };
 
 export const achievements = [
@@ -164,5 +164,5 @@ export function getLessonsForLanguage(languageId: string) {
 }
 
 export function getChallenge(challengeId: string) {
-  return challenges.find((c) => c.id.toString() === challengeId);
+  return challenges.find((c) => c.id === challengeId);
 }
