@@ -22,16 +22,16 @@ export default function LeaderboardPage() {
   return (
     <div className="space-y-8">
        <div>
-        <h1 className="text-3xl font-bold tracking-tight">Leaderboard</h1>
-        <p className="text-muted-foreground">See how you stack up against other learners.</p>
+        <h1 className="text-3xl font-bold tracking-tight">Placar de Líderes</h1>
+        <p className="text-muted-foreground">Veja como você se compara a outros aprendizes.</p>
       </div>
       <Card>
         <CardHeader>
           <div className="flex items-center gap-4">
              <Trophy className="h-10 w-10 text-yellow-500" />
             <div>
-            <CardTitle>Top Learners</CardTitle>
-            <CardDescription>This week's rankings</CardDescription>
+            <CardTitle>Melhores Alunos</CardTitle>
+            <CardDescription>Rankings desta semana</CardDescription>
             </div>
           </div>
         </CardHeader>
@@ -39,8 +39,8 @@ export default function LeaderboardPage() {
           <Table>
             <TableHeader>
               <TableRow>
-                <TableHead className="w-[80px]">Rank</TableHead>
-                <TableHead>Player</TableHead>
+                <TableHead className="w-[80px]">Posição</TableHead>
+                <TableHead>Jogador</TableHead>
                 <TableHead className="text-right">XP</TableHead>
               </TableRow>
             </TableHeader>

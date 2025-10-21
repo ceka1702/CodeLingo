@@ -18,7 +18,7 @@ export function AppHeader() {
       <div className="flex items-center gap-4">
         <div className="flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-sm font-semibold">
           <Flame className="h-5 w-5 text-orange-400" />
-          <span>{userProgress.streak} Day Streak</span>
+          <span>Sequência de {userProgress.streak} Dias</span>
         </div>
         <Avatar className="h-9 w-9">
           {userAvatar && (

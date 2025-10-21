@@ -23,14 +23,14 @@ export default function ChallengePage({
        <div className="mb-4">
         <h1 className="text-2xl font-bold tracking-tight flex items-center gap-2">
             <LanguageIcon className="h-8 w-8" />
-            <span>{language.name} Challenge</span>
+            <span>Desafio de {language.name}</span>
         </h1>
         </div>
       <div className="grid md:grid-cols-2 gap-6 flex-1">
         <Card className="flex flex-col">
           <CardHeader>
             <CardTitle>{challenge.title}</CardTitle>
-            <CardDescription>Lesson {challenge.lessonId}</CardDescription>
+            <CardDescription>Lição {challenge.lessonId}</CardDescription>
           </CardHeader>
           <CardContent className="prose prose-invert max-w-none text-muted-foreground">
             <p>{challenge.description}</p>

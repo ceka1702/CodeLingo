@@ -29,7 +29,7 @@ export function AppSidebar() {
   return (
     <Sidebar collapsible="icon">
       <SidebarHeader>
-        <Link href="/dashboard" className="flex items-center gap-2" aria-label="CodeLingo Home">
+        <Link href="/dashboard" className="flex items-center gap-2" aria-label="Página Inicial do CodeLingo">
             <Code className="size-7 text-accent" />
             <span className="text-xl font-bold">CodeLingo</span>
         </Link>
@@ -40,7 +40,7 @@ export function AppSidebar() {
             <SidebarMenuButton asChild isActive={pathname === "/dashboard"}>
               <Link href="/dashboard">
                 <LayoutDashboard />
-                Dashboard
+                Painel
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -48,7 +48,7 @@ export function AppSidebar() {
             <SidebarMenuButton asChild isActive={pathname === "/leaderboard"}>
               <Link href="/leaderboard">
                 <Trophy />
-                Leaderboard
+                Placar de Líderes
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -58,7 +58,7 @@ export function AppSidebar() {
           <Collapsible defaultOpen={true}>
             <CollapsibleTrigger className="w-full">
               <SidebarGroupLabel className="w-full justify-between">
-                My Courses
+                Meus Cursos
                 <ChevronRight className="h-4 w-4 transition-transform duration-200 [&[data-state=open]]:rotate-90" />
               </SidebarGroupLabel>
             </CollapsibleTrigger>

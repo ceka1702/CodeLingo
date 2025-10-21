@@ -22,7 +22,7 @@ export function LanguageCard({ language }: LanguageCardProps) {
           </div>
         </div>
         <Button asChild className="w-full">
-          <Link href={`/learn/${language.id}`}>Start Learning</Link>
+          <Link href={`/learn/${language.id}`}>Começar a Aprender</Link>
         </Button>
       </CardHeader>
     </Card>

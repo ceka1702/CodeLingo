@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "CodeLingo",
-  description: "Learn to code in a fun and interactive way.",
+  description: "Aprenda a programar de uma forma divertida e interativa.",
 };
 
 export default function RootLayout({
@@ -16,7 +16,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="pt" className="dark">
       <body className={inter.className}>
         {children}
         <Toaster />

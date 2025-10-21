@@ -25,7 +25,7 @@ export default function LanguageLessonsPage({
       <div className="flex items-center gap-4">
         <LanguageIcon className="h-16 w-16" />
         <div>
-            <h1 className="text-3xl font-bold tracking-tight">{language.name} Path</h1>
+            <h1 className="text-3xl font-bold tracking-tight">Trilha de {language.name}</h1>
             <p className="text-muted-foreground">{language.description}</p>
         </div>
       </div>
@@ -52,16 +52,16 @@ export default function LanguageLessonsPage({
                     <div className="flex justify-between items-start">
                         <div>
                         <CardTitle className={`${!isUnlocked && 'text-muted-foreground'}`}>{lesson.title}</CardTitle>
-                        <CardDescription>Lesson {lesson.id}</CardDescription>
+                        <CardDescription>Lição {lesson.id}</CardDescription>
                         </div>
                         {isUnlocked ? (
                         <Button asChild size="sm">
                             <Link href={`/learn/${params.language}/${firstChallengeId}`}>
-                            {lesson.completed ? "Review" : "Start"}
+                            {lesson.completed ? "Revisar" : "Começar"}
                             </Link>
                         </Button>
                         ) : (
-                        <Button size="sm" disabled>Locked</Button>
+                        <Button size="sm" disabled>Bloqueado</Button>
                         )}
                     </div>
                     </CardHeader>

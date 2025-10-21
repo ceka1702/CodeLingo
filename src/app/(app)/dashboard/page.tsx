@@ -18,21 +18,21 @@ export default function DashboardPage() {
     <div className="space-y-8">
       <div>
         <h1 className="text-3xl font-bold tracking-tight">
-          Welcome back, {userProgress.name}!
+          Bem-vindo de volta, {userProgress.name}!
         </h1>
         <p className="text-muted-foreground">
-          Let's continue your coding journey. Keep up the great work!
+          Vamos continuar sua jornada na programação. Mantenha o ótimo trabalho!
         </p>
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">Level</CardTitle>
+            <CardTitle className="text-sm font-medium">Nível</CardTitle>
             <Star className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">Level {userProgress.level}</div>
+            <div className="text-2xl font-bold">Nível {userProgress.level}</div>
             <p className="text-xs text-muted-foreground">
               {userProgress.xp} / {userProgress.xpForNextLevel} XP
             </p>
@@ -41,19 +41,19 @@ export default function DashboardPage() {
         </Card>
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">Streak</CardTitle>
+            <CardTitle className="text-sm font-medium">Sequência</CardTitle>
             <Zap className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
-            <div className="text-2xl font-bold">{userProgress.streak} Days</div>
+            <div className="text-2xl font-bold">{userProgress.streak} Dias</div>
             <p className="text-xs text-muted-foreground">
-              Keep it going to earn rewards!
+              Continue assim para ganhar recompensas!
             </p>
           </CardContent>
         </Card>
         <Card>
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-            <CardTitle className="text-sm font-medium">Achievements</CardTitle>
+            <CardTitle className="text-sm font-medium">Conquistas</CardTitle>
             <Trophy className="h-4 w-4 text-muted-foreground" />
           </CardHeader>
           <CardContent>
@@ -62,7 +62,7 @@ export default function DashboardPage() {
               {userAchievements.length}
             </div>
             <p className="text-xs text-muted-foreground">
-              Badges earned
+              Emblemas ganhos
             </p>
           </CardContent>
         </Card>
@@ -70,7 +70,7 @@ export default function DashboardPage() {
 
       <section>
         <h2 className="text-2xl font-bold tracking-tight mb-4">
-          Explore Languages
+          Explorar Linguagens
         </h2>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {languages.map((lang) => (
@@ -80,7 +80,7 @@ export default function DashboardPage() {
       </section>
 
       <section>
-        <h2 className="text-2xl font-bold tracking-tight mb-4">My Achievements</h2>
+        <h2 className="text-2xl font-bold tracking-tight mb-4">Minhas Conquistas</h2>
         <Card>
           <CardContent className="p-6">
             <div className="flex flex-wrap gap-6">

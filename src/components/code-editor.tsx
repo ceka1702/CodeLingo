@@ -28,15 +28,15 @@ export function CodeEditor({ starterCode }: { starterCode: string }) {
 
     const isSuccess = Math.random() > 0.4;
     if (isSuccess) {
-      const successMessage = "Correct! Well done. +50XP";
+      const successMessage = "Correto! Muito bem. +50XP";
       setFeedback({ type: "success", message: successMessage });
       toast({
-        title: "Challenge Passed!",
+        title: "Desafio Concluído!",
         description: successMessage,
         variant: "default"
       })
     } else {
-      const errorMessage = "Not quite. Check your variable assignment.";
+      const errorMessage = "Não está certo. Verifique a atribuição da sua variável.";
       setFeedback({ type: "error", message: errorMessage });
       toast({
         title: "Oops!",
@@ -54,7 +54,7 @@ export function CodeEditor({ starterCode }: { starterCode: string }) {
           value={code}
           onChange={(e) => setCode(e.target.value)}
           className="font-mono text-base bg-card h-full w-full resize-none border-0 rounded-t-lg rounded-b-none focus-visible:ring-0 p-4"
-          placeholder="Write your code here..."
+          placeholder="Escreva seu código aqui..."
         />
       </CardContent>
       <CardFooter className="flex-col items-start gap-4 p-4 border-t bg-primary/20">
@@ -65,7 +65,7 @@ export function CodeEditor({ starterCode }: { starterCode: string }) {
           >
             {feedback.type === 'success' ? <CheckCircle className="h-4 w-4" /> : <XCircle className="h-4 w-4" />}
             <AlertTitle className="font-bold">
-              {feedback.type === "success" ? "Success!" : "Error"}
+              {feedback.type === "success" ? "Sucesso!" : "Erro"}
             </AlertTitle>
             <AlertDescription>{feedback.message}</AlertDescription>
           </Alert>
@@ -73,11 +73,11 @@ export function CodeEditor({ starterCode }: { starterCode: string }) {
         <div className="flex w-full justify-between items-center">
           <div className="flex items-center gap-2 text-muted-foreground text-sm">
             <Terminal className="h-4 w-4" />
-            <span>Output</span>
+            <span>Saída</span>
           </div>
           <Button onClick={handleSubmit} disabled={isLoading}>
             {isLoading && <Loader className="mr-2 h-4 w-4 animate-spin" />}
-            {isLoading ? "Running..." : "Run Code"}
+            {isLoading ? "Executando..." : "Executar Código"}
           </Button>
         </div>
       </CardFooter>
