@@ -1,3 +1,30 @@
 {
-  "placeholderImages": []
-}
+  "placeholderImages": [
+    {
+      "id": "badge-pythonista",
+      "description": "Pythonista achievement badge",
+      "imageUrl": "https://picsum.photos/seed/badge1/100/100",
+      "imageHint": "snake award"
+    },
+    {
+      "id": "badge-js-wizard",
+      "description": "JavaScript Wizard achievement badge",
+      "imageUrl": "https://picsum.photos/seed/badge2/100/100",
+      "imageHint": "magic star"
+    },
+    {
+      "id": "badge-csharp-champ",
+      "description": "C# Champion achievement badge",
+      "imageUrl": "https://picsum.photos/seed/badge3/100/100",
+      "imageHint": "trophy shield"
+    },
+    {
+      "id": "badge-streak-5",
+      "description": "5-day streak achievement badge",
+      "imageUrl": "https://picsum.photos/seed/badge4/100/100",
+      "imageHint": "flame fire"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Default user avatar",
+      "imageUrl": "https://picsum.photos/seed/user1/40

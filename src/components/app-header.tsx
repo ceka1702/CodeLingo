@@ -1,0 +1,27 @@
+"use client";
+
+import Image from "next/image";
+import { SidebarTrigger } from "@/components/ui/sidebar";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Button } from "@/components/ui/button";
+import { Flame } from "lucide-react";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { userProgress } from "@/lib/data";
+
+export function AppHeader() {
+  const userAvatar = PlaceHolderImages.find(p => p.id === 'user-avatar-1');
+
+  return (
+    <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b bg-background/80 px-4 backdrop-blur-sm sm:px-6">
+      <SidebarTrigger className="md:hidden" />
+      <div className="flex-1" />
+      <div className="flex items-center gap-4">
+        <div className="flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-sm font-semibold">
+          <Flame className="h-5 w-5 text-orange-400" />
+          <span>{userProgress.streak} Day Streak</span>
+        </div>
+        <Avatar className="h-9 w-9">
+          {userAvatar && (
+            <AvatarImage src={userAvatar.imageUrl} alt={userAvatar.description} />
+          )}
+          <AvatarFallback>{userProgress.
