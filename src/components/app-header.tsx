@@ -1,10 +1,11 @@
+
 "use client";
 
 import Image from "next/image";
 import { SidebarTrigger } from "@/components/ui/sidebar";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Flame } from "lucide-react";
+import { Flame, Heart, InfinityIcon } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { userProgress } from "@/lib/data";
 
@@ -19,6 +20,14 @@ export function AppHeader() {
         <div className="flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-sm font-semibold">
           <Flame className="h-5 w-5 text-orange-400" />
           <span>Sequência de {userProgress.streak} Dias</span>
+        </div>
+        <div className="flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-sm font-semibold">
+          <Heart className="h-5 w-5 text-red-500" />
+          {userProgress.isPremium ? (
+            <InfinityIcon className="h-4 w-4" />
+          ) : (
+            <span>{userProgress.lives}</span>
+          )}
         </div>
         <Avatar className="h-9 w-9">
           {userAvatar && (

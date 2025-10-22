@@ -1,3 +1,4 @@
+
 export const languages = [
   {
     id: 'python',
@@ -90,6 +91,8 @@ export const userProgress = {
   xpForNextLevel: 1500,
   streak: 5,
   completedChallenges: ['1'],
+  lives: 5,
+  isPremium: false,
 };
 
 export const achievements = [
