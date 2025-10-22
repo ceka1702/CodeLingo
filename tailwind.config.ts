@@ -94,10 +94,20 @@ const config: Config = {
             height: '0',
           },
         },
+        rainbow: {
+          '0%, 100%': { color: 'hsl(0, 84%, 60%)' }, // Red
+          '14%': { color: 'hsl(30, 84%, 60%)' }, // Orange
+          '28%': { color: 'hsl(60, 84%, 60%)' }, // Yellow
+          '42%': { color: 'hsl(120, 84%, 60%)' },// Green
+          '57%': { color: 'hsl(240, 84%, 60%)' },// Blue
+          '71%': { color: 'hsl(270, 84%, 60%)' },// Indigo
+          '85%': { color: 'hsl(300, 84%, 60%)' },// Violet
+        }
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'rainbow': 'rainbow 4s linear infinite',
       },
     },
   },

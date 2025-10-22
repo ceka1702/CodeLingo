@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Flame, Heart, InfinityIcon } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { userProgress } from "@/lib/data";
+import { cn } from "@/lib/utils";
 
 export function AppHeader() {
   const userAvatar = PlaceHolderImages.find(p => p.id === 'user-avatar-1');
@@ -22,7 +23,10 @@ export function AppHeader() {
           <span>Sequência de {userProgress.streak} Dias</span>
         </div>
         <div className="flex items-center gap-2 rounded-full border bg-card px-3 py-1 text-sm font-semibold">
-          <Heart className="h-5 w-5 text-red-500" />
+          <Heart className={cn(
+            "h-5 w-5",
+            userProgress.isPremium ? "animate-rainbow text-red-500" : "text-red-500"
+          )} />
           {userProgress.isPremium ? (
             <InfinityIcon className="h-4 w-4" />
           ) : (
