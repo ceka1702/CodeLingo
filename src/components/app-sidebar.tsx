@@ -1,3 +1,4 @@
+
 "use client";
 
 import Link from "next/link";
@@ -18,7 +19,7 @@ import {
   CollapsibleContent,
   CollapsibleTrigger,
 } from "@/components/ui/collapsible";
-import { LayoutDashboard, Trophy, Code, ChevronRight } from "lucide-react";
+import { LayoutDashboard, Trophy, Code, ChevronRight, User } from "lucide-react";
 import { languages } from "@/lib/data";
 import { Icons } from "./icons";
 import { cn } from "@/lib/utils";
@@ -49,6 +50,14 @@ export function AppSidebar() {
               <Link href="/leaderboard">
                 <Trophy />
                 Placar de Líderes
+              </Link>
+            </SidebarMenuButton>
+          </SidebarMenuItem>
+          <SidebarMenuItem>
+            <SidebarMenuButton asChild isActive={pathname === "/settings"}>
+              <Link href="/settings">
+                <User />
+                Perfil
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -88,3 +97,4 @@ export function AppSidebar() {
     </Sidebar>
   );
 }
+
